@@ -1,0 +1,16 @@
+name: ARTEX
+id: ari:cloud:compass:a2e680e8-84b4-492b-b81a-63ccf54df4ee:component/08293dd5-9ad1-4ed5-b339-095a7626ef2b/7e814486-64db-4cf8-86b0-368605755ecc
+description: 'ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.'
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/LacunaSoftware/ARTEX
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
